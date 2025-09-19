@@ -1,0 +1,44 @@
+﻿<Window x:Class="SaludAp.Window3"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SaludAp"
+        mc:Ignorable="d"
+        Title="Window3" Height="450" Width="800">
+    <Grid RenderTransformOrigin="0.402,0.767" Background="#FFE4FFF8">
+        <Border BorderBrush="{DynamicResource {x:Static SystemColors.AccentColorBrushKey}}" BorderThickness="2" CornerRadius="15" HorizontalAlignment="Left" Height="377" Margin="39,35,0,0" VerticalAlignment="Top" Width="241" Background="White"/>
+        <Image HorizontalAlignment="Left" Height="147" Margin="82,49,0,0" VerticalAlignment="Top" Width="150" Source="/f2.png">
+            <Image.OpacityMask>
+                <ImageBrush ImageSource="/Captura de pantalla 2024-06-11 001857.png" TileMode="None" Stretch="Fill"/>
+            </Image.OpacityMask>
+        </Image>
+        <Label Content="Jose Lopez " HorizontalAlignment="Left" Margin="82,0,0,0" VerticalAlignment="Center" Width="171" FontSize="16" Foreground="#FF07763C" RenderTransformOrigin="0.693,0.467"/>
+        <Button Content="Editar Perfil" HorizontalAlignment="Left" Margin="82,238,0,0" VerticalAlignment="Top" Width="147" Click="Button_Click" BorderBrush="{DynamicResource {x:Static SystemColors.AccentColorDark1BrushKey}}"/>
+        <Label Content="Email" HorizontalAlignment="Left" Margin="82,270,0,0" VerticalAlignment="Top"/>
+        <Label Content="Telèfono " HorizontalAlignment="Left" Margin="82,301,0,0" VerticalAlignment="Top"/>
+        <Label Content="Dirreciòn" HorizontalAlignment="Left" Margin="82,332,0,0" VerticalAlignment="Top"/>
+        <Label Content="Tipo de Sangre " HorizontalAlignment="Left" Margin="47,363,0,0" VerticalAlignment="Top"/>
+        <TextBox HorizontalAlignment="Left" Margin="145,270,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="94"/>
+        <TextBox HorizontalAlignment="Left" Margin="145,301,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="94"/>
+        <TextBox HorizontalAlignment="Left" Margin="145,332,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="94"/>
+        <TextBox HorizontalAlignment="Left" Margin="145,363,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="94"/>
+        <Border BorderBrush="{DynamicResource {x:Static SystemColors.AccentColorBrushKey}}" BorderThickness="2" CornerRadius ="15" HorizontalAlignment="Left" Height="216" Margin="330,49,0,0" VerticalAlignment="Top" Width="440" RenderTransformOrigin="0.041,1.005" Background="White"/>
+        <Label Content="Acceso Rapido" HorizontalAlignment="Left" Margin="506,49,0,0" VerticalAlignment="Top" FontFamily="Bahnschrift Light" FontSize="16"/>
+        <Label Content="Navega rapidamente a los servicios ultilizados " HorizontalAlignment="Left" Margin="394,78,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.289,-0.153" FontSize="16"/>
+        <Border BorderBrush="Black" BorderThickness="1" HorizontalAlignment="Left" Height="51" Margin="394,122,0,0" VerticalAlignment="Top" Width="91"/>
+        <Border BorderBrush="Black" BorderThickness="1" HorizontalAlignment="Left" Height="52" Margin="530,122,0,0" VerticalAlignment="Top" Width="97"/>
+        <Border BorderBrush="Black" BorderThickness="1" HorizontalAlignment="Left" Height="52" Margin="530,200,0,0" VerticalAlignment="Top" Width="97"/>
+        <Border BorderBrush="Black" BorderThickness="1" HorizontalAlignment="Left" Height="52" Margin="394,198,0,0" VerticalAlignment="Top" Width="91"/>
+        <Label Content="Mis Citas " HorizontalAlignment="Left" Margin="409,130,0,0" VerticalAlignment="Top"/>
+        <Label Content="Historial Medico" HorizontalAlignment="Left" Margin="530,131,0,0" VerticalAlignment="Top"/>
+        <Label Content="Label" HorizontalAlignment="Left" Margin="808,311,0,0" VerticalAlignment="Top"/>
+        <Label Content="Notificaciones " HorizontalAlignment="Left" Margin="394,211,0,0" VerticalAlignment="Top"/>
+        <Label Content="Tunos Virtuales " HorizontalAlignment="Left" Margin="533,211,0,0" VerticalAlignment="Top"/>
+        <Border BorderBrush="{DynamicResource MahApps.Brushes.Button.CleanWindow.Close.Background.Pressed}" BorderThickness="2" CornerRadius="15" HorizontalAlignment="Left" Height="101" Margin="330,311,0,0" VerticalAlignment="Top" Width="440" Background="White"/>
+        <Label Content="Contactos de Emergencia" HorizontalAlignment="Left" Margin="455,315,0,0" VerticalAlignment="Top" FontSize="16"/>
+        <Label Content="Pedro Garcia +505 89765433" HorizontalAlignment="Left" Margin="409,363,0,0" VerticalAlignment="Top" Width="235" FontSize="14"/>
+        <Button Content="LLamar " HorizontalAlignment="Left" Margin="649,363,0,0" VerticalAlignment="Top" Click="Button_Click_1" Width="83"/>
+
+    </Grid>
+</Window>
